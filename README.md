@@ -105,7 +105,7 @@ Missing salaries were kept as `NULL`/blank and **never replaced with zero**. The
 
 ## Author
 
-**[Your Name]**
-[LinkedIn profile link] · [Email]
+**[mayer hany]**
+[www.linkedin.com/in/mayer-hany-322b1824b] · [mayerhany05@gmail.com]
 
 *Dataset credit: Kaggle user arshkon. This project is for educational purposes.*
